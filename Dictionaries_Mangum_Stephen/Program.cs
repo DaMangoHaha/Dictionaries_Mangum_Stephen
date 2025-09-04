@@ -40,6 +40,7 @@ namespace Dictionaries_Mangum_Stephen
             else
             {
                 Console.WriteLine("There is no game in the eleventh position.");
+            }
 
                 if (topGames.ContainsKey(5))
                 {
@@ -65,7 +66,8 @@ namespace Dictionaries_Mangum_Stephen
                 {
                     Console.WriteLine($"Key: {kvp.Key}, Value: {kvp.Value}");
                 }
-            }
+
+            capitals.Clear();
         }
     }
 }
